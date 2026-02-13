@@ -1,4 +1,30 @@
+# Sensitive credentials - NEVER commit these
 client_secret.json
 token.pickle
 token.json
+
+# Video files (usually large, store elsewhere)
 video.mp4
+*.mp4
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
